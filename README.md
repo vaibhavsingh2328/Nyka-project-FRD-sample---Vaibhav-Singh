@@ -1,7 +1,6 @@
 # Nyka-project-FRD-sample---Vaibhav-Singh
 Nykaa – Payment Gateway Enhancement &amp; Bug Resolution  Introduction  
-Functional Requirements Document (FRD) – Explanation (≈350 Words)
-
+Functional Requirements Document (FRD)
 A Functional Requirements Document (FRD) is a detailed document that describes how the system will meet the business requirements defined in the BRD. While the BRD focuses on business needs, the FRD explains the system's functionality, workflows, validation rules, security requirements, and acceptance criteria. It acts as a technical reference for developers, testers, solution architects, and product teams, ensuring that the software is built according to agreed business expectations.
 
 For the Nykaa Payment Gateway Enhancement & Bug Resolution project, the FRD outlines the complete functionality of the enhanced payment system. It specifies support for multiple payment methods, including UPI, Debit/Credit Cards, Wallets, and Buy Now Pay Later (BNPL) services. It also introduces an automatic gateway retry mechanism so that if one payment gateway fails, the transaction can be processed through another available gateway, improving the overall payment success rate.
